@@ -1,0 +1,7 @@
+{
+  "auth_events": 10,
+  "network_events": 7,
+  "endpoint_events": 7,
+  "security_events": 4,
+  "total_events": 28
+}

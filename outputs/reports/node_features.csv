@@ -1,0 +1,46 @@
+node_id,node_type,label,in_degree,out_degree,total_degree,degree_centrality,betweenness_centrality,closeness_centrality,pagerank,community_id,min_hops_from_external
+user:jsmith,User,jsmith,5,11,16,0.2727,0.0459,0.0744,0.0298,2,1
+host:db-srv-01,Host,db-srv-01,4,6,10,0.1818,0.0451,0.165,0.0368,0,2
+host:fin-srv-01,Host,fin-srv-01,3,6,9,0.1818,0.0388,0.1674,0.0369,0,2
+host:app-srv-01,Host,app-srv-01,3,5,8,0.1591,0.0335,0.0818,0.025,0,-1
+ip:10.0.3.20,IPAddress,10.0.3.20,2,2,4,0.0909,0.0273,0.0606,0.0291,1,-1
+ip:10.0.2.15,IPAddress,10.0.2.15,2,1,3,0.0682,0.0173,0.0455,0.0189,1,-1
+host:ws-alice,Host,ws-alice,1,3,4,0.0909,0.0122,0.0303,0.0164,0,-1
+proc:fin-srv-01:tar:9511,Process,tar (9511),3,1,4,0.0909,0.0106,0.1595,0.028,1,2
+proc:db-srv-01:pg_dump:9102,Process,pg_dump (9102),3,1,4,0.0909,0.009,0.1564,0.0295,1,2
+proc:web-srv-01:curl:8815,Process,curl (8815),3,2,5,0.1136,0.0075,0.1033,0.0257,2,2
+user:carol,User,carol,1,1,2,0.0455,0.0063,0.0227,0.0189,2,-1
+host:web-srv-01,Host,web-srv-01,4,8,12,0.1818,0.0056,0.0655,0.0174,0,1
+user:bob,User,bob,2,3,5,0.0909,0.0055,0.0227,0.0145,2,-1
+user:alice,User,alice,1,2,3,0.0682,0.0053,0.0227,0.0145,2,-1
+proc:app-srv-01:git:4410,Process,git (4410),3,1,4,0.0909,0.0042,0.0909,0.0283,1,-1
+user:dave,User,dave,1,1,2,0.0455,0.0037,0.0227,0.0189,2,-1
+proc:web-srv-01:bash:8801,Process,bash (8801),3,2,5,0.1136,0.0026,0.092,0.0241,1,2
+proc:ws-alice:chrome.exe:2104,Process,chrome.exe (2104),3,1,4,0.0909,0.0021,0.0727,0.0297,2,-1
+ip:10.0.4.50,IPAddress,10.0.4.50,1,1,2,0.0455,0.0021,0.0517,0.0226,1,-1
+proc:web-srv-01:cat:8840,Process,cat (8840),3,1,4,0.0909,0.0016,0.1033,0.0257,2,2
+host:ext-c2-01,Host,ext-c2-01,2,2,4,0.0682,0.0008,0.1367,0.0189,0,2
+host:ws-bob,Host,ws-bob,1,2,3,0.0682,0.0005,0.0303,0.0143,0,-1
+ip:91.214.124.77,IPAddress,91.214.124.77,4,0,4,0.0909,0.0,0.1908,0.0495,1,0
+svc:https:443,Service,https:443,4,0,4,0.0682,0.0,0.1818,0.0379,2,3
+file:ws-alice:/home/alice/reports/q3.pdf,File,/home/alice/reports/q3.pdf,1,0,1,0.0227,0.0,0.0568,0.0354,0,-1
+file:db-srv-01:/tmp/dump.sql,File,/tmp/dump.sql,1,0,1,0.0227,0.0,0.1227,0.0353,0,3
+file:web-srv-01:/etc/app/db_creds.env,File,/etc/app/db_creds.env,2,0,2,0.0455,0.0,0.1058,0.0349,0,2
+file:app-srv-01:/srv/app/repo/config.yaml,File,/srv/app/repo/config.yaml,1,0,1,0.0227,0.0,0.0736,0.0343,0,-1
+file:fin-srv-01:/srv/finance/payroll_2026.xlsx,File,/srv/finance/payroll_2026.xlsx,1,0,1,0.0227,0.0,0.1285,0.034,0,3
+svc:ssh:22,Service,ssh:22,8,0,8,0.0909,0.0,0.1572,0.0319,2,2
+file:web-srv-01:/tmp/.cache_upd,File,/tmp/.cache_upd,1,0,1,0.0227,0.0,0.0833,0.0211,0,3
+svc:postgres:5432,Service,postgres:5432,2,0,2,0.0227,0.0,0.1238,0.018,2,3
+svc:rdp:3389,Service,rdp:3389,2,0,2,0.0227,0.0,0.1302,0.0165,2,3
+svc:workstation-login:443,Service,workstation-login:443,1,0,1,0.0227,0.0,0.0341,0.0148,2,-1
+ip:185.220.101.42,IPAddress,185.220.101.42,0,4,4,0.0455,0.0,0.0,0.0102,1,0
+ip:10.0.1.22,IPAddress,10.0.1.22,0,3,3,0.0455,0.0,0.0,0.0102,0,-1
+ip:10.0.2.10,IPAddress,10.0.2.10,0,3,3,0.0682,0.0,0.0,0.0102,1,-1
+ip:10.0.1.15,IPAddress,10.0.1.15,0,2,2,0.0455,0.0,0.0,0.0102,0,-1
+ip:10.0.1.30,IPAddress,10.0.1.30,0,1,1,0.0227,0.0,0.0,0.0102,1,-1
+ip:10.0.1.41,IPAddress,10.0.1.41,0,1,1,0.0227,0.0,0.0,0.0102,1,-1
+proc:ws-alice:explorer.exe:1020,Process,explorer.exe (1020),0,1,1,0.0227,0.0,0.0,0.0102,2,-1
+proc:app-srv-01:bash:4380,Process,bash (4380),0,1,1,0.0227,0.0,0.0,0.0102,1,-1
+proc:web-srv-01:sshd:1120,Process,sshd (1120),0,1,1,0.0227,0.0,0.0,0.0102,2,-1
+proc:db-srv-01:sshd:2201,Process,sshd (2201),0,1,1,0.0227,0.0,0.0,0.0102,1,-1
+proc:fin-srv-01:cmd.exe:9400,Process,cmd.exe (9400),0,1,1,0.0227,0.0,0.0,0.0102,1,-1

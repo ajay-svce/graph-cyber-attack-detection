@@ -1,0 +1,11 @@
+event_id,timestamp,username,role,privilege,source_ip,is_internal,target_host,service,port,status
+AUTH-001,2026-11-30T08:05:00,alice,analyst,standard,10.0.1.15,True,ws-alice,workstation-login,443,success
+AUTH-002,2026-11-30T08:10:00,bob,developer,standard,10.0.1.22,True,ws-bob,ssh,22,success
+AUTH-003,2026-11-30T08:14:00,bob,developer,standard,10.0.1.22,True,app-srv-01,ssh,22,success
+AUTH-004,2026-11-30T08:20:00,carol,dba,admin,10.0.1.30,True,db-srv-01,postgres,5432,success
+AUTH-005,2026-11-30T08:25:00,dave,finance,standard,10.0.1.41,True,fin-srv-01,https,443,success
+AUTH-006,2026-11-30T08:40:00,jsmith,sysadmin,admin,185.220.101.42,False,web-srv-01,ssh,22,failed
+AUTH-007,2026-11-30T08:41:00,jsmith,sysadmin,admin,185.220.101.42,False,web-srv-01,ssh,22,failed
+AUTH-008,2026-11-30T08:42:00,jsmith,sysadmin,admin,185.220.101.42,False,web-srv-01,ssh,22,success
+AUTH-009,2026-11-30T08:55:00,jsmith,sysadmin,admin,10.0.2.10,True,db-srv-01,ssh,22,success
+AUTH-010,2026-11-30T09:03:00,jsmith,sysadmin,admin,10.0.3.20,True,fin-srv-01,rdp,3389,success

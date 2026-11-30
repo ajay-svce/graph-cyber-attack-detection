@@ -1,0 +1,5 @@
+event_id,timestamp,alert_type,severity,source_entity,target_entity,description
+SEC-001,2026-11-30T08:41:00,BruteForceSSH,medium,ip:185.220.101.42,host:web-srv-01,Multiple failed SSH logins from external Tor exit IP
+SEC-002,2026-11-30T08:45:00,SuspiciousDownloadExec,high,proc:web-srv-01:curl:8815,ip:91.214.124.77,Curl piping remote payload to shell
+SEC-003,2026-11-30T08:50:00,CredentialFileAccess,high,user:jsmith,file:web-srv-01:/etc/app/db_creds.env,Read access to database credentials file
+SEC-004,2026-11-30T09:12:00,LargeOutboundExfiltration,critical,host:fin-srv-01,ip:91.214.124.77,58.4 MB outbound transfer to known C2 IP
